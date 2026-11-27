@@ -206,7 +206,7 @@ html { scroll-padding-top: 64px; }
     <span class="eyebrow">User manual · iPhone &amp; Android · Family emergency plan</span>
   </div>
   <h1>MeetPoint Manual</h1>
-  <p class="lede">After an earthquake, a fire or a long blackout, calls fail and families can't reach each other. MeetPoint keeps your family's plan on every phone — where to meet, who does what — and sends your news every way it can at the same time: text message, internet, phones nearby and Meshtastic® radio. More ways mean more chances that it gets through — but no way is a promise.</p>
+  <p class="lede">After an earthquake, a fire or a long blackout, calls fail and families can't reach each other. MeetPoint keeps your family's plan on every phone — where to meet, who does what — and gets your news through the way that works: internet, text message, phones nearby or Meshtastic® radio. More ways mean more chances that it gets through — but no way is a promise.</p>
 
   <div class="tour">
     <video controls preload="metadata" poster="img/poster.jpg" src="../media/MeetPoint-Tour.mp4?v=20261111c"></video>
@@ -254,6 +254,7 @@ html { scroll-padding-top: 64px; }
         </table>
       </div>
       <div class="note"><p><strong>Keep MeetPoint running.</strong> It works in the background, also with the screen locked. Don't swipe it away from the recent apps: a closed MeetPoint can't pass messages on, and your family sees you as <em>Offline</em>.</p></div>
+      <div class="note"><p><strong>Phones nearby and the radio start off.</strong> Searching for phones and radios over Bluetooth all day costs battery, so MeetPoint starts with only the internet and text messages on. Switch the others on when you need them — on the day, or now if you want them ready: tap the network icons, then <strong>press and hold</strong> Phones nearby (or Meshtastic radio) and confirm with ✓ (chapter 08). Linking a radio switches the radio on by itself.</p></div>
       <p>What works with no internet: the whole plan, GPS and distances, the saved map, phones nearby, the Meshtastic radio and text messages. Only searching for an address and downloading the map need internet.</p>
     </section>
 
@@ -305,8 +306,8 @@ html { scroll-padding-top: 64px; }
       <h2><span class="num">04</span>The plan screen</h2>
       <p class="intro">MeetPoint opens straight on the plan, with or without a network. From top to bottom:</p>
       <ul>
-        <li><strong>The family's name and ⚙︎</strong> — the settings: plan, people, invite, networks, language.</li>
-        <li><strong>Network icons</strong> — SMS, Internet, Nearby, Radio, each in the colour of how it's doing right now (chapter 08). Tap them for the details.</li>
+        <li><strong>⚙︎ and the family's name</strong> — ⚙︎, on the left as in Arke, opens the settings: plan, people, invite, networks, Share My Position, language.</li>
+        <li><strong>Network icons</strong> — Internet, SMS, Nearby, Radio (the same order as Arke), each in the colour of how it's doing right now (chapter 08). Nearby and Radio start off, struck through. Tap the icons for the details, and press and hold a network there to switch it on or off.</li>
         <li><strong>I'm OK</strong> and <strong>Help</strong> — your news to the family (chapter 05).</li>
         <li><strong>Send My Situation by SMS</strong> — the text message, when you choose to send one (chapter 09). Only on phones that can send texts.</li>
         <li><strong>Family</strong> — you first, then everyone else: how they are, how news reaches them and where they are (chapter 06). Touch and hold a person to call or text them.</li>
@@ -324,7 +325,7 @@ html { scroll-padding-top: 64px; }
     <section class="ch" id="alert">
       <h2><span class="num">05</span>“I'm OK” and “Help”</h2>
       <p class="intro">Two buttons, side by side, hard to mix up: <strong>I'm OK</strong> in green and <strong>Help</strong> in red. Tap one and it stays lit.</p>
-      <p>Your news goes out at once on every network that works — the internet, phones nearby and your Meshtastic radio — sealed so only your family can read it, with where you are. MeetPoint keeps sending it until <strong>everyone in the family</strong> has confirmed it, and then stops using the other networks. Each family phone confirms on its own; you don't wait for anyone to tap anything.</p>
+      <p>Your news goes out over the internet while this phone has it; with no internet, to phones nearby and on your Meshtastic radio, once you switched them on (chapter 08). It's sealed so only your family can read it, with where you are. MeetPoint keeps sending it until <strong>everyone in the family</strong> has confirmed it. One way at a time keeps the radio quiet, since its airtime is shared with everyone nearby; if you want every way at once, tap the network icons and <strong>Send on All Networks Now</strong>. Each family phone confirms on its own; you don't wait for anyone to tap anything.</p>
       <p>The lit button rides along with your position: every time it goes out, your family sees again how you are.</p>
       <h3>Is it through?</h3>
       <p>Watch your own row at the top of the Family list:</p>
@@ -340,6 +341,7 @@ html { scroll-padding-top: 64px; }
       <p>You don't need to tell anyone you arrived. When you get to a meeting point (or an emergency point), MeetPoint tells the family on its own, and their list shows the point's number next to you. When you walk well away from it (about 150 m), it tells them you left.</p>
       <h3>Your position</h3>
       <p>MeetPoint sends where you are about every 15 minutes, when you moved, over the internet and phones nearby. On the radio it goes at most once an hour (every 15 minutes while your “I'm OK” or “Help” is on), because every radio nearby shares the same airtime. It never goes by text message on its own. Between positions, a small “I'm here” signal tells the family you are still reachable.</p>
+      <p><strong>To save battery</strong>, turn off ⚙︎ → <strong>Share My Position</strong> (it's on to start with). Then your position goes to the family only with “I'm OK”, “Help” and your text message, MeetPoint no longer tells them when you reach a meeting point while it's in the background, and the GPS works fully only while MeetPoint is on screen — the distances to the points still work there.</p>
     </section>
 
     <!-- 06 -->
@@ -384,7 +386,15 @@ html { scroll-padding-top: 64px; }
     <!-- 08 -->
     <section class="ch" id="networks">
       <h2><span class="num">08</span>Networks</h2>
-      <p class="intro">MeetPoint uses four ways to reach the family, all at once. The icons at the top of the plan show how each is doing right now.</p>
+      <p class="intro">MeetPoint has four ways to reach the family. While the internet works, your news goes only that way; with no internet, to phones nearby and on the radio. A text message goes when you choose. The icons at the top of the plan show how each way is doing right now, in this order: Internet, SMS, Nearby, Radio.</p>
+      <h3>Switching networks on and off</h3>
+      <p>The internet and text messages are on from the start. <strong>Phones nearby and the Meshtastic radio start off</strong>, struck through: searching over Bluetooth all day drains the battery. To switch one on:</p>
+      <ol class="steps">
+        <li>Tap the network icons at the top of the plan. <strong>Networks</strong> opens, with each network in words.</li>
+        <li><strong>Press and hold</strong> the network — Phones nearby, or Meshtastic radio.</li>
+        <li>Confirm with <strong>✓</strong>. Its icon on the plan is no longer struck through.</li>
+      </ol>
+      <p>Press and hold it again to switch it off. Switch phones nearby on when the network is down or about to be — on the day, everyone in the family should. Linking a radio (chapter 10) switches the radio on by itself.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Colour</th><th>Meaning</th></tr></thead>
@@ -397,26 +407,25 @@ html { scroll-padding-top: 64px; }
           </tbody>
         </table>
       </div>
-      <h3>1 · Text message (SMS)</h3>
-      <p>Needs only a mobile signal, not internet, and often gets through when calls don't. Sent when you choose to (chapter 09).</p>
-      <h3>2 · Internet</h3>
+      <h3>1 · Internet</h3>
       <p>Over Wi-Fi or mobile data, sealed messages go through a relay server. The server — by default the NeedToApp server — can't read them or tell who's talking. It keeps them for 48 hours, so a phone that was offline catches up when it comes back. Everyone in the family must use the same server: ⚙︎ → <strong>Internet Relay</strong> shows it, whether it's working, and lets you turn the internet off for MeetPoint or use your own <a href="https://ntfy.sh">ntfy</a> server.</p>
+      <h3>2 · Text message (SMS)</h3>
+      <p>Needs only a mobile signal, not internet, and often gets through when calls don't. Sent when you choose to (chapter 09).</p>
       <h3>3 · Phones nearby</h3>
-      <p>With no network at all, phones with MeetPoint pass messages to each other over Bluetooth, about 10 to 50 metres apart — iPhone and Android alike. Two iPhones also meet over Wi-Fi.</p>
-      <p>Each phone keeps the family's recent messages and passes them on to any family phone it meets, also phones of other families, which carry them sealed without being able to read them. “I'm OK”, “Help”, arrivals and cancels are carried for up to 7 days, positions for a day. So a family member who walks from one place to another can carry everyone's news with them.</p>
+      <p>When this phone has no internet, and even with no network at all, phones with MeetPoint pass messages to each other over Bluetooth, about 10 to 50 metres apart — iPhone and Android alike. Two iPhones also meet over Wi-Fi.</p>
+      <p>Off until you switch it on (above). Each phone keeps the family's recent messages and passes them on to any family phone it meets, also phones of other families, which carry them sealed without being able to read them. “I'm OK”, “Help”, arrivals and cancels are carried for up to 7 days, positions for a day. So a family member who walks from one place to another can carry everyone's news with them.</p>
       <h3>4 · Meshtastic radio</h3>
-      <p>A small LoRa radio that carries short messages for kilometres, from radio to radio, with no phone network (chapter 10).</p>
+      <p>A small LoRa radio that carries short messages for kilometres, from radio to radio, with no phone network (chapter 10). Off until you link a radio or switch it on (above).</p>
       <p>Tap the network icons to see each network in words, and how many messages this phone is carrying to pass on.</p>
       <h3>What MeetPoint can't promise</h3>
       <p>No app can promise that a message gets through in every emergency. Each way needs something to work: a mobile signal for text messages, Wi-Fi or mobile data for the internet, a family phone within Bluetooth range for phones nearby, a radio within reach for Meshtastic. When none of them works, your news waits on the phone until one does. That's why the plan matters most: agree on the meeting points now, and go to them on the day even if no message arrives. In danger, call 112 or your local emergency number first.</p>
-      <h3>Switching a network off</h3>
-      <p>All four are on, and that's how they should stay. To test one network on its own, or to save battery, <strong>press and hold</strong> a network in Networks and confirm with ✓. It shows “Turned off”, and its icon on the plan is struck through. Press and hold it again to switch it back on.</p>
     </section>
 
     <!-- 09 -->
     <section class="ch" id="sms">
       <h2><span class="num">09</span>Text messages</h2>
       <p class="intro">MeetPoint never sends a text message on its own. When you want one to go out, tap <strong>Send My Situation by SMS</strong>.</p>
+      <p><strong>Only to the numbers in the plan</strong>, as in Arke. Each person puts their own mobile number when they join, or later in ⚙︎ → their name; it goes to the whole family at once, over the internet or phones nearby. The button works once you have put your number and someone else in the family has too; until then it's greyed out and says what's missing.</p>
       <p>The text goes to everyone in the family with a number. It says who you are, how you are (“I'm OK”, “I NEED HELP”, or where you are) and any emergency points, with a MeetPoint link that carries the same news sealed. For example:</p>
       <p><code>Miguel: I'm OK. Open in MeetPoint: https://meetpoint-family.github.io/m/#…</code></p>
       <p>Your messages app opens with everyone's numbers and the text filled in: tap send. Receiving one, tap its MeetPoint link (<code>https://meetpoint-family.github.io/m/#…</code>) to open the news in MeetPoint. What the link carries comes after the <code>#</code>: it never reaches the website, and only your family's MeetPoint can read it.</p>
@@ -499,10 +508,10 @@ html { scroll-padding-top: 64px; }
             <tr><td>Nearby icon grey</td><td>Bluetooth is off, or MeetPoint isn't allowed to use it. Turn it on.</td></tr>
             <tr><td>My icon stays yellow</td><td>Nobody in the family has your news yet. It keeps going out on its own; if it's urgent, also use Send My Situation by SMS.</td></tr>
             <tr><td>No SMS button</td><td>This phone can't send texts (no SIM). Use the other networks.</td></tr>
-            <tr><td>Radio: “Looking for…” stays</td><td>Switch the radio on and bring it close. Close the Meshtastic app, or disconnect the radio in it.</td></tr>
+            <tr><td>Radio: “Looking for…” stays</td><td>Switch the radio on and bring it close. A radio talks to one app at a time: if the list shows it as <strong>In use by another app on this phone</strong>, unlink it there first (Arke, Meshtastic). If another phone holds it, close the app on that phone.</td></tr>
             <tr><td>Radio icon yellow</td><td>Connected, but no family radio heard. Check that the family's radios are on, on the same region, mode and channel. Move higher or outside; radios reach much further with a clear view.</td></tr>
             <tr><td>Radio: “Pairing Lost” (iPhone)</td><td>The radio was reset. Settings → Bluetooth → ⓘ next to the radio → Forget This Device, then link it again (chapter 10).</td></tr>
-            <tr><td>An icon is struck through</td><td>That network was switched off. Networks → press and hold it → ✓.</td></tr>
+            <tr><td>An icon is struck through</td><td>That network is off — Nearby and Radio start that way. Tap the icons → press and hold the network → ✓.</td></tr>
             <tr><td>The map shows no streets</td><td>The offline map wasn't saved yet: it needs internet once. Until then, the Simple Map still shows points, family and distances.</td></tr>
             <tr><td>Search finds nothing</td><td>Search needs internet. Try a shorter name, or tap the map instead.</td></tr>
             <tr><td>“This message is from another family's plan”</td><td>The link or invite belongs to a different family. Ask your family for theirs.</td></tr>
@@ -528,8 +537,10 @@ html { scroll-padding-top: 64px; }
             <tr><td>Tell everyone you're safe</td><td>I'm OK</td></tr>
             <tr><td>Ask for help</td><td>Help</td></tr>
             <tr><td>Take it back</td><td>Tap the lit button again</td></tr>
-            <tr><td>Send a text message</td><td>Send My Situation by SMS</td></tr>
+            <tr><td>Send a text message</td><td>Send My Situation by SMS (needs your number: ⚙︎ → your name)</td></tr>
             <tr><td>See the networks</td><td>Tap the icons at the top</td></tr>
+            <tr><td>Save battery: stop sending my position</td><td>⚙︎ → Share My Position off</td></tr>
+            <tr><td>Switch phones nearby or the radio on</td><td>Tap the icons → press and hold the network → ✓</td></tr>
             <tr><td>Distances, coordinates</td><td>Map → table under the map; tap coordinates to copy</td></tr>
             <tr><td>Call or text someone</td><td>Touch and hold their row in Family</td></tr>
             <tr><td>Link a radio</td><td>⚙︎ → Meshtastic Radio → Search for Radios</td></tr>
