@@ -263,7 +263,7 @@ html { scroll-padding-top: 64px; }
       <h2><span class="num">02</span>Making the family</h2>
       <p class="intro">On the first screen, tap <strong>Make a New Plan</strong>. Only one person does this; the others join afterwards.</p>
       <h3>About you</h3>
-      <p>Type your name and your mobile number, and pick your dot for the map: a colour and one or two letters. The number lets the family text you when there's no internet. Names are unique in the family. Tap <kbd>✓</kbd>.</p>
+      <p>Type your name and your mobile number, and pick your dot for the map: a colour and one or two letters. The number lets the family text you when there's no internet; you can put it or change it later in ⚙︎ → <strong>My Mobile Number</strong>, as in Arke's Settings. Names are unique in the family. Tap <kbd>✓</kbd>.</p>
       <h3>Meeting points</h3>
       <p>A new plan starts with the three meeting points that civil protection guides recommend. Everyone goes to point 1. If it can't be reached, or nobody arrives in time, they go to the next one.</p>
       <div class="table-wrap">
@@ -306,7 +306,7 @@ html { scroll-padding-top: 64px; }
       <h2><span class="num">04</span>The plan screen</h2>
       <p class="intro">MeetPoint opens straight on the plan, with or without a network. From top to bottom:</p>
       <ul>
-        <li><strong>⚙︎ and the family's name</strong> — ⚙︎, on the left as in Arke, opens the settings: plan, people, invite, networks, Share My Position, language.</li>
+        <li><strong>⚙︎ and the family's name</strong> — ⚙︎, on the left as in Arke, opens the settings: plan, people, invite, networks, My Mobile Number, Share My Position, Pass On Other Families' Messages, language.</li>
         <li><strong>Network icons</strong> — Internet, SMS, Nearby, Radio (the same order as Arke), each in the colour of how it's doing right now (chapter 08). Nearby and Radio start off, struck through. Tap the icons for the details, and press and hold a network there to switch it on or off.</li>
         <li><strong>I'm OK</strong> and <strong>Help</strong> — your news to the family (chapter 05).</li>
         <li><strong>Send My Situation by SMS</strong> — the text message, when you choose to send one (chapter 09). Only on phones that can send texts.</li>
@@ -414,6 +414,7 @@ html { scroll-padding-top: 64px; }
       <h3>3 · Phones nearby</h3>
       <p>When this phone has no internet, and even with no network at all, phones with MeetPoint pass messages to each other over Bluetooth, about 10 to 50 metres apart — iPhone and Android alike. Two iPhones also meet over Wi-Fi.</p>
       <p>Off until you switch it on (above). Each phone keeps the family's recent messages and passes them on to any family phone it meets, also phones of other families, which carry them sealed without being able to read them. “I'm OK”, “Help”, arrivals and cancels are carried for up to 7 days, positions for a day. So a family member who walks from one place to another can carry everyone's news with them.</p>
+      <p><strong>Pass On Other Families' Messages</strong> (⚙︎, on to start with): this phone also carries other families' messages to the next MeetPoint phone it meets, by phones nearby and the radio — the way news crosses a city when there's no network, and the way their phones carry yours. They stay sealed: you can't read them, and they can't read yours. Switch it off and this phone keeps and passes on only your family's messages.</p>
       <h3>4 · Meshtastic radio</h3>
       <p>A small LoRa radio that carries short messages for kilometres, from radio to radio, with no phone network (chapter 10). Off until you link a radio or switch it on (above).</p>
       <p>Tap the network icons to see each network in words, and how many messages this phone is carrying to pass on.</p>
@@ -425,7 +426,7 @@ html { scroll-padding-top: 64px; }
     <section class="ch" id="sms">
       <h2><span class="num">09</span>Text messages</h2>
       <p class="intro">MeetPoint never sends a text message on its own. When you want one to go out, tap <strong>Send My Situation by SMS</strong>.</p>
-      <p><strong>Only to the numbers in the plan</strong>, as in Arke. Each person puts their own mobile number when they join, or later in ⚙︎ → their name; it goes to the whole family at once, over the internet or phones nearby. The button works once you have put your number and someone else in the family has too; until then it's greyed out and says what's missing.</p>
+      <p><strong>Only to the numbers in the plan</strong>, as in Arke. Each person puts their own mobile number when they join, or later in ⚙︎ → <strong>My Mobile Number</strong>; it goes to the whole family at once, over the internet or phones nearby. The button works once you have put your number and someone else in the family has too; until then it's greyed out and says what's missing.</p>
       <p>The text goes to everyone in the family with a number. It says who you are, how you are (“I'm OK”, “I NEED HELP”, or where you are) and any emergency points, with a MeetPoint link that carries the same news sealed. For example:</p>
       <p><code>Miguel: I'm OK. Open in MeetPoint: https://meetpoint-family.github.io/m/#…</code></p>
       <p>Your messages app opens with everyone's numbers and the text filled in: tap send. Receiving one, tap its MeetPoint link (<code>https://meetpoint-family.github.io/m/#…</code>) to open the news in MeetPoint. What the link carries comes after the <code>#</code>: it never reaches the website, and only your family's MeetPoint can read it.</p>
@@ -537,9 +538,10 @@ html { scroll-padding-top: 64px; }
             <tr><td>Tell everyone you're safe</td><td>I'm OK</td></tr>
             <tr><td>Ask for help</td><td>Help</td></tr>
             <tr><td>Take it back</td><td>Tap the lit button again</td></tr>
-            <tr><td>Send a text message</td><td>Send My Situation by SMS (needs your number: ⚙︎ → your name)</td></tr>
+            <tr><td>Send a text message</td><td>Send My Situation by SMS (needs your number: ⚙︎ → My Mobile Number)</td></tr>
             <tr><td>See the networks</td><td>Tap the icons at the top</td></tr>
             <tr><td>Save battery: stop sending my position</td><td>⚙︎ → Share My Position off</td></tr>
+            <tr><td>Carry only my family's messages</td><td>⚙︎ → Pass On Other Families' Messages off</td></tr>
             <tr><td>Switch phones nearby or the radio on</td><td>Tap the icons → press and hold the network → ✓</td></tr>
             <tr><td>Distances, coordinates</td><td>Map → table under the map; tap coordinates to copy</td></tr>
             <tr><td>Call or text someone</td><td>Touch and hold their row in Family</td></tr>
